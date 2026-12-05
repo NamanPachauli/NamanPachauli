@@ -117,9 +117,13 @@ I enjoy understanding how infrastructure works behind real-world applications an
 
 ### 📈 Contribution Activity Graph
 
+
+<h3 align="center">📈 GitHub Contribution Graph</h3>
+
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=NamanPachauli&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+  <img src="https://ghchart.rshah.org/40916c/NamanPachauli" alt="Naman Pachauli GitHub Contribution Graph" width="100%" />
 </p>
+
 
 ---
 
