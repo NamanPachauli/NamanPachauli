@@ -104,16 +104,41 @@ I enjoy understanding how infrastructure works behind real-world applications an
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=NamanPachauli&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=NamanPachauli\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=NamanPachauli&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=NamanPachauli\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165"/> \</p>
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=NamanPachauli&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NamanPachauli&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=NamanPachauli&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=NamanPachauli\&theme=tokyonight\&hide_border=true)" width="70%"/> \</p>
+### 🔥 GitHub Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=NamanPachauli&theme=tokyonight&hide_border=true" width="70%" />
+</p>
+
+### 📈 Contribution Activity Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=NamanPachauli&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+</p>
 
 ---
 
 ## 🤝 Connect With Me
 
-\<p align="left">   \<a href="[https://github.com/NamanPachauli](https://github.com/NamanPachauli)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>   \</a>   \<a href="[https://linkedin.com/in/naman-pachauli-05127a371](https://linkedin.com/in/naman-pachauli-05127a371)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>   \</a>   \<a href="mailto\:namanpachauli\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/>   \</a> \</p>
+<p align="center">
+  <a href="https://github.com/NamanPachauli">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://linkedin.com/in/naman-pachauli-05127a371">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:namanpachauli@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
 
 ---
 
-\<p align="center">   \*\*Building. Learning. Automating. Improving.\*\* ☁️ \</p>
+<p align="center">
+  **Building. Learning. Automating. Improving.** ☁️
+</p>
